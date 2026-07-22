@@ -1,0 +1,31 @@
+BARISTA — SITIO WEB HTML
+========================
+
+Este paquete es una página web HTML tradicional. No necesita WordPress,
+React, Node.js ni ninguna instalación adicional.
+
+ARCHIVOS
+--------
+index.html        Página principal y contenido.
+styles.css        Diseño, colores y adaptación para celulares.
+script.js         Carta interactiva, menú móvil, QR y WhatsApp.
+qrcode.min.js     Generador local del código QR.
+
+CÓMO ABRIRLA
+------------
+Hacé doble clic en index.html. Se abrirá en el navegador.
+
+CÓMO PUBLICARLA
+---------------
+Subí todos estos archivos juntos, sin cambiar sus nombres, a la carpeta
+pública de cualquier hosting. El archivo index.html debe quedar en la raíz.
+
+PERSONALIZACIÓN
+---------------
+Para cambiar el WhatsApp, buscá 541148327624 dentro de index.html.
+La dirección, los horarios, los precios y los textos también se editan allí.
+
+IMPORTANTE
+----------
+Las fotografías y las tipografías se cargan desde internet. El resto del
+sitio, incluido el generador del QR, está contenido en este paquete.
